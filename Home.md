@@ -3,10 +3,7 @@ for a food distribution organization in South Carolina.
 
 Installation: Homeplate runs on an Apache/MySQL/PHP server.  To install it, 
 
-1. Download the [Demo Version](https://drive.google.com/drive/folders/13pdYv0IAtgiFk2jwsM2nGtLcoHgWUr5M?usp=sharing), which has 2 files and 1 folder:
-* sh-homeplate.zip
-* homeplatedb.sql
-* homeplateftp1
+1. Download the [Demo Version](https://drive.google.com/drive/folders/13pdYv0IAtgiFk2jwsM2nGtLcoHgWUr5M?usp=sharing), which has 2 files and 1 folder: sh-homeplate.zip, homeplatedb.sql, and homeplateftp1
 1. create a MySQL database "homeplatedb" on your server's localhost with database, user, and password 
  = "homeplatedb"
 1. Import the file "homeplatedb.sql" from your downloaded Demo Version into the 
