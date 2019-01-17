@@ -1,4 +1,4 @@
-Instructors who are interested in adapting Homeplate for a different course and client application may freely download and use any of the following resources as a starting point:
+Instructors who are interested in adapting Homeplate for their own course and a different client may freely download and re-use any of the following resources as a starting point:
 
 1. [Design document](https://drive.google.com/file/d/1-vPSmD9WVvdLZQ4z2y8zKfhpy3uZbMZ5/view?usp=sharing)
 1. [Source code](https://github.com/megandalster/sh-homeplate/)
