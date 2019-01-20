@@ -16,8 +16,9 @@ login screen.
 
 Usage: Homeplate can run stand-alone or it can be used in conjunction with Homeplate.mobile, 
 an Android app that allows drivers to record and upload weights of food pickups and dropoffs 
-on their truck routes.  To download, install, and run Homeplate.mobile together with Homeplate,
-see the README at https://github.com/megandalster/Homeplate.mobile/wiki/.
+on their truck routes.  When running stand-alone, Homeplate may be embedded inside an iframe
+in a browser, which provides easy access for your users.  An example of such an embedding is
+shown at https://npfi.org/homebase-demo.
 
 Credits: Homeplate was developed in 2012 by Hartley Brody, Richardo Hopkins, 
 Nicholas Wetzel, and Allen Tucker.  Since then, it has been significantly upgraded 
