@@ -4,6 +4,6 @@ Instructors who are interested in adapting Homeplate for their own course and a 
 1. [Source code](https://github.com/megandalster/sh-homeplate/)
 1. [Course syllabus](https://drive.google.com/file/d/)
 1. [Assignments](https://drive.google.com/drive/folders/)
-1. [Sandbox setup for testing](https://github.com/megandalster/sh-homeplate/wiki/)
+1. [Sandbox setup for testing](https://github.com/megandalster/sh-homeplate/wiki/installation-and-reuse)
 
 These resources are licensed under a Creative Commons Attribution-ShareAlike 3.0 Unported License. The Code base is licensed under a GPL license.
