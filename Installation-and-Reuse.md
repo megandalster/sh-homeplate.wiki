@@ -28,4 +28,5 @@ License: GNU General Public License v3.0 (https://www.gnu.org/licenses/gpl.txt)
 
 For more details on using Homeplate as a project in a CO-FOSS course, see our textbook
 (https://npfi.org/teaching-resources/).
-For any questions, please contact [Allen Tucker](mailto:allen@npfi.org).
+
+For any other questions, please contact [Allen Tucker](mailto:allen@npfi.org).
