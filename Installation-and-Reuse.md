@@ -10,7 +10,7 @@ database homeplatedemodb.
 1. Uncompress the file "sh-homeplate.zip" into the root directory of your server's localhost.
 1. Set your browser to the file sh-homeplate/index.php in the root directory.  You should see the Homeplate
 login screen.  
-1. Login with Bluffton and password Truck to get driver access to Homeplate, for recurding food weights pocked up and dropped off at several locations.
+1. Login with username = Bluffton and password = Truck to get driver access to Homeplate.  As a driver, you can record food weights pocked up and dropped off at several locations.  For full administrative access to all routes and historical data, login with username = Admin1234567890 (same password).
 
 Credits: Homeplate was developed in 2012 by Hartley Brody, Richardo Hopkins, 
 Nicholas Wetzel, and Allen Tucker.  Since then, it has been significantly upgraded 
